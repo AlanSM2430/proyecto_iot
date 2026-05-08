@@ -1,0 +1,9 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.4\tools/idf_monitor.py -p COM11 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c6 --revision 0 --decode-panic backtrace C:\Espressif\frameworks\esp-idf-v5.5.4\proyecto_iot\build\proyecto_iot.elf C:\Espressif\frameworks\esp-idf-v5.5.4\proyecto_iot\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.4\tools\idf.py' '-p' 'COM11'
+[0;32mI (26061) TEST: === Probando 115200 baud (TX:7, RX:10) ===[0m
+[0;33mW (30061) TEST: 115200: Sin respuesta[0m
+[0;32mI (30061) TEST: === Probando 9600 baud (TX:7, RX:10) ===[0m
+[0;33mW (34061) TEST: 9600: Sin respuesta[0m
+[0;32mI (34061) TEST: === Probando 57600 baud (TX:7, RX:10) ===[0m
+[0;33mW (38061) TEST: 57600: Sin respuesta[0m
+[0;32mI (38061) TEST: === FIN PRUEBA ===[0m
+[0;32mI (38061) TEST: Pines correctos: TX=7, RX=10, PWRKEY=15[0m

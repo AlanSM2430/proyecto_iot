@@ -1,0 +1,190 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.4\tools/idf_monitor.py -p COM11 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c6 --revision 0 --decode-panic backtrace C:\Espressif\frameworks\esp-idf-v5.5.4\proyecto_iot\build\proyecto_iot.elf C:\Espressif\frameworks\esp-idf-v5.5.4\proyecto_iot\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.4\tools\idf.py' '-p' 'COM11'
+[0;32mI (29371) MODEM: [0m
+[0;32mI (29371) MODEM: --- Detectando comunicación (TX:7, RX:10) ---[0m
+[0;32mI (29371) MODEM:   Probando baudrate: 115200[0m
+[0;33mW (34071) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (34071) MODEM:   Probando baudrate: 9600[0m
+[0;33mW (38771) MODEM:   ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (38771) MODEM:   Probando baudrate: 57600[0m
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0x2d (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875730,len:0x16f4
+load:0x4086b910,len:0xed0
+load:0x4086e610,len:0x319c
+entry 0x4086b91a
+[0;32mI (23) boot: ESP-IDF v5.5.4-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time May  6 2026 14:39:54[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot: efuse block revision: v0.3[0m
+[0;32mI (28) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (35) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (59) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (65) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (72) boot: End of partition table[0m
+[0;32mI (75) esp_image: segment 0: paddr=00010020 vaddr=42020020 size=0bafch ( 47868) map[0m
+[0;32mI (92) esp_image: segment 1: paddr=0001bb24 vaddr=40800000 size=044f4h ( 17652) load[0m
+[0;32mI (96) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=19014h (102420) map[0m
+[0;32mI (116) esp_image: segment 3: paddr=0003903c vaddr=408044f4 size=08f60h ( 36704) load[0m
+[0;32mI (125) esp_image: segment 4: paddr=00041fa4 vaddr=4080d460 size=01abch (  6844) load[0m
+[0;32mI (130) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (131) boot: Disabling RNG early entropy source...[0m
+[0;32mI (143) cpu_start: Unicore app[0m
+[0;32mI (151) cpu_start: GPIO 17 and 16 are used as console UART I/O pins[0m
+[0;32mI (151) cpu_start: Pro cpu start user code[0m
+[0;32mI (152) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (154) app_init: Application information:[0m
+[0;32mI (157) app_init: Project name:     proyecto_iot[0m
+[0;32mI (162) app_init: App version:      v5.5.4-dirty[0m
+[0;32mI (166) app_init: Compile time:     May  6 2026 14:39:15[0m
+[0;32mI (171) app_init: ELF file SHA256:  be5f403d0...[0m
+[0;32mI (175) app_init: ESP-IDF:          v5.5.4-dirty[0m
+[0;32mI (180) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (184) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (188) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (191) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (198) heap_init: At 4080FF50 len 0006C6C0 (433 KiB): RAM[0m
+[0;32mI (203) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (208) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (214) spi_flash: detected chip: generic[0m
+[0;32mI (217) spi_flash: flash io: dio[0m
+[0;33mW (220) spi_flash: Detected size(8192k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (232) ADC: legacy driver is deprecated, please migrate to `esp_adc/adc_oneshot.h`[0m
+[0;32mI (240) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (246) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (252) coexist: coex firmware version: 093e3d2[0m
+[0;32mI (257) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (261) main_task: Started on CPU0[0m
+[0;32mI (261) main_task: Calling app_main()[0m
+[0;32mI (261) MAIN: ╔══════════════════════════════════════╗[0m
+[0;32mI (271) MAIN: ║   IoT Firmware v1.0 - ESP32-C6      ║[0m
+[0;32mI (281) MAIN: ║   Modem: Quectel BG95-M3            ║[0m
+[0;32mI (281) MAIN: ║   SIM: Itelcel                      ║[0m
+[0;32mI (291) MAIN: ╚══════════════════════════════════════╝[0m
+[0;32mI (301) MAIN: [0m
+[0;32mI (301) MAIN: LEDs inicializados[0m
+[0;32mI (301) MODEM: [0m
+[0;32mI (311) MODEM: ╔══════════════════════════════════════╗[0m
+[0;32mI (321) MODEM: ║     INICIANDO MODEM BG95-M3         ║[0m
+[0;32mI (321) MODEM: ╚══════════════════════════════════════╝[0m
+[0;32mI (331) MODEM: [0m
+[0;32mI (341) MODEM: --- Verificando alimentación ---[0m
+[0;32mI (341) MODEM: Voltaje BG95: 737mV (raw:774)[0m
+[0;33mW (341) MODEM: ⚠️ Voltaje BAJO - BG95 necesita 3.3V-4.3V (típico 3.8V)[0m
+[0;32mI (351) MODEM: [0m
+[0;32mI (351) MODEM: --- Encendiendo módem ---[0m
+[0;32mI (361) MODEM: ========================================[0m
+[0;32mI (361) MODEM: Encendiendo BG95 (GPIO15)...[0m
+[0;32mI (371) MODEM: ========================================[0m
+[0;32mI (4371) MODEM: PWRKEY completado[0m
+[0;32mI (4371) MODEM: ========================================[0m
+[0;32mI (4371) MODEM: Esperando 25 segundos para arranque...[0m
+[0;32mI (4371) MODEM: (LED STA debe estar VERDE, LED NET buscando)[0m
+[0;32mI (29371) MODEM: [0m
+[0;32mI (29371) MODEM: --- Detectando comunicación (TX:7, RX:10) ---[0m
+[0;32mI (29371) MODEM:   Probando baudrate: 115200[0m
+[0;33mW (34071) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (34071) MODEM:   Probando baudrate: 9600[0m
+[0;33mW (38771) MODEM:   ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (38771) MODEM:   Probando baudrate: 57600[0m
+[0;33mW (43471) MODEM:   ✗ Sin respuesta a 57600 baudios[0m
+[0;32mI (43471) MODEM:   Probando baudrate: 230400[0m
+[0;33mW (48171) MODEM:   ✗ Sin respuesta a 230400 baudios[0m
+[0;32mI (48171) MODEM:   Probando baudrate: 460800[0m
+[0;33mW (52871) MODEM:   ✗ Sin respuesta a 460800 baudios[0m
+[0;32mI (52871) MODEM: [0m
+[0;33mW (52871) MODEM: --- Probando TX/RX intercambiados ---[0m
+[0;32mI (52871) MODEM:   Probando baudrate: 115200[0m
+[0;33mW (57571) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (57571) MODEM:   Probando baudrate: 9600[0m
+[0;33mW (62271) MODEM:   ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (62271) MODEM:   Probando baudrate: 57600[0m
+[0;33mW (66971) MODEM:   ✗ Sin respuesta a 57600 baudios[0m
+[0;32mI (66971) MODEM:   Probando baudrate: 230400[0m
+[0;33mW (71671) MODEM:   ✗ Sin respuesta a 230400 baudios[0m
+[0;32mI (71671) MODEM:   Probando baudrate: 460800[0m
+[0;33mW (76371) MODEM:   ✗ Sin respuesta a 460800 baudios[0m
+[0;32mI (76371) MODEM: [0m
+[0;33mW (76371) MODEM: --- Probando diferentes pines UART ---[0m
+[0;32mI (76371) MODEM: Combinación TX:4 RX:5[0m
+[0;32mI (76371) MODEM:   Probando baudrate: 115200[0m
+[0;33mW (81071) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (81071) MODEM:   Probando baudrate: 9600[0m
+[0;33mW (85771) MODEM:   ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (85771) MODEM:   Probando baudrate: 57600[0m
+[0;33mW (90471) MODEM:   ✗ Sin respuesta a 57600 baudios[0m
+[0;32mI (90471) MODEM: Combinación TX:5 RX:4[0m
+[0;32mI (90471) MODEM:   Probando baudrate: 115200[0m
+[0;33mW (95171) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (95171) MODEM:   Probando baudrate: 9600[0m
+[0;33mW (99871) MODEM:   ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (99871) MODEM:   Probando baudrate: 57600[0m
+[0;33mW (104571) MODEM:   ✗ Sin respuesta a 57600 baudios[0m
+[0;32mI (104571) MODEM: Combinación TX:12 RX:13[0m
+[0;32mI (104571) MODEM:   Probando baudrate: 115200[0m
+[0;33mW (109271) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (109271) MODEM:   Probando baudrate: 9600[0m
+[0;33mW (113971) MODEM:   ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (113971) MODEM:   Probando baudrate: 57600[0m
+[0;33mW (118671) MODEM:   ✗ Sin respuesta a 57600 baudios[0m
+[0;32mI (118671) MODEM: Combinación TX:13 RX:12[0m
+[0;32mI (118671) MODEM:   Probando baudrate: 115200[0m
+[0;33mW (123371) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (123371) MODEM:   Probando baudrate: 9600[0m
+[0;33mW (128071) MODEM:   ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (128071) MODEM:   Probando baudrate: 57600[0m
+[0;33mW (132771) MODEM:   ✗ Sin respuesta a 57600 baudios[0m
+[0;32mI (132771) MODEM: Combinación TX:6 RX:2[0m
+[0;32mI (132771) MODEM:   Probando baudrate: 115200[0m
+[0;33mW (137471) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (137471) MODEM:   Probando baudrate: 9600[0m
+[0;33mW (142171) MODEM:   ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (142171) MODEM:   Probando baudrate: 57600[0m
+[0;33mW (146871) MODEM:   ✗ Sin respuesta a 57600 baudios[0m
+[0;32mI (146871) MODEM: Combinación TX:2 RX:6[0m
+[0;32mI (146871) MODEM:   Probando baudrate: 115200[0m
+[0;33mW (151571) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (151571) MODEM:   Probando baudrate: 9600[0m
+[0;33mW (156271) MODEM:   ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (156271) MODEM:   Probando baudrate: 57600[0m
+[0;33mW (160971) MODEM:   ✗ Sin respuesta a 57600 baudios[0m
+[0;32mI (160971) MODEM: Combinación TX:21 RX:22[0m
+[0;32mI (160971) MODEM:   Probando baudrate: 115200[0m
+[0;33mW (165671) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (165671) MODEM:   Probando baudrate: 9600[0m
+[0;33mW (170371) MODEM:   ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (170371) MODEM:   Probando baudrate: 57600[0m
+[0;33mW (175071) MODEM:   ✗ Sin respuesta a 57600 baudios[0m
+[0;32mI (175071) MODEM: Combinación TX:22 RX:21[0m
+[0;32mI (175071) MODEM:   Probando baudrate: 115200[0m
+[0;33mW (179771) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (179771) MODEM:   Probando baudrate: 9600[0m
+[0;33mW (184471) MODEM:   ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (184471) MODEM:   Probando baudrate: 57600[0m
+[0;33mW (189171) MODEM:   ✗ Sin respuesta a 57600 baudios[0m
+[0;32mI (189171) MODEM: [0m
+[1;31mE (189171) MODEM: ╔══════════════════════════════════════╗[0m
+[1;31mE (189171) MODEM: ║  ❌ NO SE DETECTÓ COMUNICACIÓN      ║[0m
+[1;31mE (189181) MODEM: ║     CON EL BG95                     ║[0m
+[1;31mE (189181) MODEM: ╠══════════════════════════════════════╣[0m
+[1;31mE (189201) MODEM: ║ Posibles causas:                    ║[0m
+[1;31mE (189201) MODEM: ║ 1. Voltaje insuficiente (<3.3V)     ║[0m
+[1;31mE (189211) MODEM: ║ 2. Level shifter 1.8V necesario     ║[0m
+[1;31mE (189211) MODEM: ║ 3. Pines UART incorrectos           ║[0m
+[1;31mE (189221) MODEM: ║ 4. BG95 no arrancó correctamente    ║[0m
+[1;31mE (189221) MODEM: ╚══════════════════════════════════════╝[0m
+[1;31mE (189241) MAIN: FATAL: No se pudo inicializar el módem[0m
+[0;32mI (189241) main_task: Returned from app_main()[0m
+E BOD: Brownout detector was triggered
+
+
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x3 (LP_SW_HPSYS),boot:0x2

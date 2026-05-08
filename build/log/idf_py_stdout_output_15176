@@ -1,0 +1,186 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.4\tools/idf_monitor.py -p COM11 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c6 --revision 0 --decode-panic backtrace C:\Espressif\frameworks\esp-idf-v5.5.4\proyecto_iot\build\proyecto_iot.elf C:\Espressif\frameworks\esp-idf-v5.5.4\proyecto_iot\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.4\tools\idf.py' '-p' 'COM11'
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0x2d (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875730,len:0x16f4
+load:0x4086b910,len:0xed0
+load:0x4086e610,len:0x319c
+entry 0x4086b91a
+[0;32mI (23) boot: ESP-IDF v5.5.4-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time May  6 2026 14:39:54[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot: efuse block revision: v0.3[0m
+[0;32mI (28) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (35) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (59) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (65) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (72) boot: End of partition table[0m
+[0;32mI (75) esp_image: segment 0: paddr=00010020 vaddr=42020020 size=0bbc4h ( 48068) map[0m
+[0;32mI (92) esp_image: segment 1: paddr=0001bbec vaddr=40800000 size=0442ch ( 17452) load[0m
+[0;32mI (96) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=19130h (102704) map[0m
+[0;32mI (117) esp_image: segment 3: paddr=00039158 vaddr=4080442c size=09028h ( 36904) load[0m
+[0;32mI (125) esp_image: segment 4: paddr=00042188 vaddr=4080d460 size=01abch (  6844) load[0m
+[0;32mI (130) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (131) boot: Disabling RNG early entropy source...[0m
+[0;32mI (143) cpu_start: Unicore app[0m
+[0;32mI (151) cpu_start: GPIO 17 and 16 are used as console UART I/O pins[0m
+[0;32mI (152) cpu_start: Pro cpu start user code[0m
+[0;32mI (152) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (154) app_init: Application information:[0m
+[0;32mI (157) app_init: Project name:     proyecto_iot[0m
+[0;32mI (162) app_init: App version:      v5.5.4-dirty[0m
+[0;32mI (166) app_init: Compile time:     May  6 2026 14:39:15[0m
+[0;32mI (171) app_init: ELF file SHA256:  0f951b951...[0m
+[0;32mI (175) app_init: ESP-IDF:          v5.5.4-dirty[0m
+[0;32mI (180) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (184) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (188) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (192) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (198) heap_init: At 4080FF50 len 0006C6C0 (433 KiB): RAM[0m
+[0;32mI (203) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (208) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (214) spi_flash: detected chip: generic[0m
+[0;32mI (217) spi_flash: flash io: dio[0m
+[0;33mW (220) spi_flash: Detected size(8192k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (233) ADC: legacy driver is deprecated, please migrate to `esp_adc/adc_oneshot.h`[0m
+[0;32mI (240) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (246) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (253) coexist: coex firmware version: 093e3d2[0m
+[0;32mI (257) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (261) main_task: Started on CPU0[0m
+[0;32mI (261) main_task: Calling app_main()[0m
+[0;32mI (261) MAIN: ╔══════════════════════════════════════╗[0m
+[0;32mI (271) MAIN: ║   IoT Firmware v1.0 - ESP32-C6      ║[0m
+[0;32mI (281) MAIN: ║   Modem: Quectel BG95-M3            ║[0m
+[0;32mI (281) MAIN: ║   SIM: Itelcel                      ║[0m
+[0;32mI (291) MAIN: ╚══════════════════════════════════════╝[0m
+[0;32mI (301) MAIN: [0m
+[0;32mI (301) MAIN: PRUEBA: Pulsando GPIO15...[0m
+[0;32mI (1111) MAIN: GPIO15 pulsado. ¿LED STA encendió?[0m
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0x2d (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875730,len:0x16f4
+load:0x4086b910,len:0xed0
+load:0x4086e610,len:0x319c
+entry 0x4086b91a
+[0;32mI (23) boot: ESP-IDF v5.5.4-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time May  6 2026 14:39:54[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot: efuse block revision: v0.3[0m
+[0;32mI (28) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (35) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (59) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (65) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (72) boot: End of partition table[0m
+[0;32mI (75) esp_image: segment 0: paddr=00010020 vaddr=42020020 size=0bbc4h ( 48068) map[0m
+[0;32mI (92) esp_image: segment 1: paddr=0001bbec vaddr=40800000 size=0442ch ( 17452) load[0m
+[0;32mI (96) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=19130h (102704) map[0m
+[0;32mI (117) esp_image: segment 3: paddr=00039158 vaddr=4080442c size=09028h ( 36904) load[0m
+[0;32mI (125) esp_image: segment 4: paddr=00042188 vaddr=4080d460 size=01abch (  6844) load[0m
+[0;32mI (130) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (131) boot: Disabling RNG early entropy source...[0m
+[0;32mI (143) cpu_start: Unicore app[0m
+[0;32mI (151) cpu_start: GPIO 17 and 16 are used as console UART I/O pins[0m
+[0;32mI (152) cpu_start: Pro cpu start user code[0m
+[0;32mI (152) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (154) app_init: Application information:[0m
+[0;32mI (157) app_init: Project name:     proyecto_iot[0m
+[0;32mI (162) app_init: App version:      v5.5.4-dirty[0m
+[0;32mI (166) app_init: Compile time:     May  6 2026 14:39:15[0m
+[0;32mI (171) app_init: ELF file SHA256:  0f951b951...[0m
+[0;32mI (175) app_init: ESP-IDF:          v5.5.4-dirty[0m
+[0;32mI (180) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (184) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (188) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (192) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (198) heap_init: At 4080FF50 len 0006C6C0 (433 KiB): RAM[0m
+[0;32mI (203) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (208) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (214) spi_flash: detected chip: generic[0m
+[0;32mI (217) spi_flash: flash io: dio[0m
+[0;33mW (220) spi_flash: Detected size(8192k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (233) ADC: legacy driver is deprecated, please migrate to `esp_adc/adc_oneshot.h`[0m
+[0;32mI (240) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (246) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (253) coexist: coex firmware version: 093e3d2[0m
+[0;32mI (257) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (261) main_task: Started on CPU0[0m
+[0;32mI (261) main_task: Calling app_main()[0m
+[0;32mI (261) MAIN: ╔══════════════════════════════════════╗[0m
+[0;32mI (271) MAIN: ║   IoT Firmware v1.0 - ESP32-C6      ║[0m
+[0;32mI (281) MAIN: ║   Modem: Quectel BG95-M3            ║[0m
+[0;32mI (281) MAIN: ║   SIM: Itelcel                      ║[0m
+[0;32mI (291) MAIN: ╚══════════════════════════════════════╝[0m
+[0;32mI (301) MAIN: [0m
+[0;32mI (301) MAIN: PRUEBA: Pulsando GPIO15...[0m
+[0;32mI (1111) MAIN: GPIO15 pulsado. ¿LED STA encendió?[0m
+[0;32mI (6111) MAIN: PRUEBA: Pulsando GPIO27...[0m
+[0;32mI (6911) MAIN: GPIO27 pulsado. ¿LED STA encendió?[0m
+[0;32mI (11911) MAIN: LEDs inicializados[0m
+[0;32mI (11911) MODEM: [0m
+[0;32mI (11911) MODEM: ╔══════════════════════════════════════╗[0m
+[0;32mI (11911) MODEM: ║     INICIANDO MODEM BG95-M3         ║[0m
+[0;32mI (11921) MODEM: ╚══════════════════════════════════════╝[0m
+[0;32mI (11931) MODEM: [0m
+[0;32mI (11931) MODEM: --- Verificando alimentación ---[0m
+[0;32mI (11931) MODEM: Voltaje BG95: 756mV (raw:794)[0m
+[0;33mW (11941) MODEM: ⚠️ Voltaje BAJO - BG95 necesita 3.3V-4.3V (típico 3.8V)[0m
+[0;32mI (11951) MODEM: [0m
+[0;32mI (11951) MODEM: --- Encendiendo módem ---[0m
+[0;32mI (11951) MODEM: ========================================[0m
+[0;32mI (11961) MODEM: Encendiendo BG95 (GPIO27)...[0m
+[0;32mI (11961) MODEM: ========================================[0m
+[0;32mI (15971) MODEM: PWRKEY completado[0m
+[0;32mI (15971) MODEM: ========================================[0m
+[0;32mI (15971) MODEM: Esperando 25 segundos para arranque...[0m
+[0;32mI (15971) MODEM: (LED STA debe estar VERDE, LED NET buscando)[0m
+[0;32mI (40971) MODEM: [0m
+[0;32mI (40971) MODEM: --- Detectando comunicación (TX:7, RX:10) ---[0m
+[0;32mI (40971) MODEM:   Probando baudrate: 9600[0m
+[0;33mW (45671) MODEM:   ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (45671) MODEM:   Probando baudrate: 4800[0m
+[0;33mW (50371) MODEM:   ✗ Sin respuesta a 4800 baudios[0m
+[0;32mI (50371) MODEM:   Probando baudrate: 2400[0m
+[0;33mW (55071) MODEM:   ✗ Sin respuesta a 2400 baudios[0m
+[0;32mI (55071) MODEM:   Probando baudrate: 115200[0m
+[0;33mW (59771) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (59771) MODEM:   Probando baudrate: 57600[0m
+[0;33mW (64471) MODEM:   ✗ Sin respuesta a 57600 baudios[0m
+[0;32mI (64471) MODEM: [0m
+[0;33mW (64471) MODEM: --- Probando TX/RX intercambiados ---[0m
+[0;32mI (64471) MODEM:   Probando baudrate: 9600[0m
+[0;33mW (69171) MODEM:   ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (69171) MODEM:   Probando baudrate: 4800[0m
+[0;33mW (73871) MODEM:   ✗ Sin respuesta a 4800 baudios[0m
+[0;32mI (73871) MODEM:   Probando baudrate: 2400[0m
+[0;33mW (78571) MODEM:   ✗ Sin respuesta a 2400 baudios[0m
+[0;32mI (78571) MODEM:   Probando baudrate: 115200[0m
+[0;33mW (83271) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (83271) MODEM:   Probando baudrate: 57600[0m
+[0;33mW (87971) MODEM:   ✗ Sin respuesta a 57600 baudios[0m
+[0;32mI (87971) MODEM: [0m
+[0;33mW (87971) MODEM: --- Probando diferentes pines UART ---[0m
+[0;32mI (87971) MODEM: Combinación TX:4 RX:5[0m
+[0;32mI (87971) MODEM:   Probando baudrate: 9600[0m
+[0;33mW (92671) MODEM:   ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (92671) MODEM:   Probando baudrate: 4800[0m
+[0;33mW (97371) MODEM:   ✗ Sin respuesta a 4800 baudios[0m
+[0;32mI (97371) MODEM:   Probando baudrate: 115200[0m
+[0;33mW (102071) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (102071) MODEM: Combinación TX:5 RX:4[0m
+[0;32mI (102071) MODEM:   Probando baudrate: 9600[0m

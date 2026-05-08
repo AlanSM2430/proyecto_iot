@@ -1,0 +1,15 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.4\tools/idf_monitor.py -p COM11 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c6 --revision 0 --decode-panic backtrace C:\Espressif\frameworks\esp-idf-v5.5.4\proyecto_iot\build\proyecto_iot.elf C:\Espressif\frameworks\esp-idf-v5.5.4\proyecto_iot\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.4\tools\idf.py' '-p' 'COM11'
+[0;33mW (34071) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (34071) MODEM:   Probando baudrate: 9600[0m
+[0;33mW (38771) MODEM:   ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (38771) MODEM:   Probando baudrate: 57600[0m
+[0;33mW (43471) MODEM:   ✗ Sin respuesta a 57600 baudios[0m
+[0;32mI (43471) MODEM:   Probando baudrate: 230400[0m
+[0;33mW (48171) MODEM:   ✗ Sin respuesta a 230400 baudios[0m
+[0;32mI (48171) MODEM:   Probando baudrate: 460800[0m
+[0;33mW (52871) MODEM:   ✗ Sin respuesta a 460800 baudios[0m
+[0;32mI (52871) MODEM: [0m
+[0;33mW (52871) MODEM: --- Probando TX/RX intercambiados ---[0m
+[0;32mI (52871) MODEM:   Probando baudrate: 115200[0m
+[0;33mW (57571) MODEM:   ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (57571) MODEM:   Probando baudrate: 9600[0m

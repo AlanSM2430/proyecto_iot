@@ -1,0 +1,16 @@
+idf_component_register(
+    SRCS 
+        "main.c"
+        "led_controller.c"
+        "modem_manager.c"
+        "mqtt_manager.c"
+        "metrics_manager.c"
+        "config_manager.c"
+    INCLUDE_DIRS 
+        "."
+    REQUIRES 
+        driver 
+        esp_adc 
+        nvs_flash
+        esp_timer
+)

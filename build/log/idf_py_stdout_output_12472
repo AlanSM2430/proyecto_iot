@@ -1,0 +1,26 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.4\tools/idf_monitor.py -p COM11 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c6 --revision 0 --decode-panic backtrace C:\Espressif\frameworks\esp-idf-v5.5.4\proyecto_iot\build\proyecto_iot.elf C:\Espressif\frameworks\esp-idf-v5.5.4\proyecto_iot\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.4\tools\idf.py' '-p' 'COM11'
+[0;32mI (29061) MODEM: Detectando baudrate...[0m
+[0;32mI (29061) MODEM: Probando baudrate: 115200[0m
+[0;33mW (41661) MODEM: ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (41661) MODEM: Probando baudrate: 9600[0m
+[0;33mW (54261) MODEM: ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (54261) MODEM: Probando baudrate: 57600[0m
+[0;33mW (66861) MODEM: ✗ Sin respuesta a 57600 baudios[0m
+[0;32mI (66861) MODEM: Probando baudrate: 230400[0m
+[0;33mW (79461) MODEM: ✗ Sin respuesta a 230400 baudios[0m
+[0;32mI (79461) MODEM: Probando baudrate: 460800[0m
+[0;33mW (92061) MODEM: ✗ Sin respuesta a 460800 baudios[0m
+[0;33mW (92061) MODEM: Probando con TX/RX intercambiados...[0m
+[0;32mI (92061) MODEM: Probando baudrate: 115200[0m
+[0;33mW (104661) MODEM: ✗ Sin respuesta a 115200 baudios[0m
+[0;32mI (104661) MODEM: Probando baudrate: 9600[0m
+[0;33mW (117261) MODEM: ✗ Sin respuesta a 9600 baudios[0m
+[0;32mI (117261) MODEM: Probando baudrate: 57600[0m
+[0;33mW (129861) MODEM: ✗ Sin respuesta a 57600 baudios[0m
+[0;32mI (129861) MODEM: Probando baudrate: 230400[0m
+[0;33mW (142461) MODEM: ✗ Sin respuesta a 230400 baudios[0m
+[0;32mI (142461) MODEM: Probando baudrate: 460800[0m
+[0;33mW (155061) MODEM: ✗ Sin respuesta a 460800 baudios[0m
+[1;31mE (155061) MODEM: ❌ No se detectó comunicación con BG95[0m
+[1;31mE (155061) MAIN: FATAL: Módem no responde[0m
+[0;32mI (155061) main_task: Returned from app_main()[0m
